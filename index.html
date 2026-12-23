@@ -1,0 +1,573 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masal Dünyası | Bir Varmış Bir Yokmuş</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ÜST MENÜ -->
+    <nav>
+        <div class="logo">📖 Masal Dünyası</div>
+
+        <div class="menu">
+            <a href="#anasayfa">Ana Sayfa</a>
+            <a href="#masallar">Masallar</a>
+<a href="#analizler">Masal Analizleri</a>
+<a href="#kesfet">Keşfet</a>
+<a href="#hakkimizda">Hakkımızda</a>        </div>
+    </nav>
+
+    <!-- ANA SAYFA -->
+    <header id="anasayfa">
+        <span class="solSus" aria-hidden="true">🏰</span>
+        <span class="sagSus" aria-hidden="true">☾</span>
+
+        <p class="ustYazi">✦ BİR VARMIŞ BİR YOKMUŞ ✦</p>
+
+        <h1>Masal Dünyası</h1>
+
+        <p class="slogan">
+            Hayal gücünün kapılarını arala...
+        </p>
+
+        <div class="yildizlar" aria-hidden="true">
+            ✧ ✦ ✧
+        </div>
+    </header>
+
+    <main>
+
+        <!-- MASALLAR BÖLÜMÜ -->
+        <section id="masallar">
+
+            <div class="bolumBasligi">
+                <h2>✦ Masal Koleksiyonu ✦</h2>
+                <p>Birbirinden büyülü hikâyeler seni bekliyor.</p>
+            </div>
+
+            <!-- ARAMA -->
+            <div class="aramaAlani">
+                <input
+                    type="text"
+                    id="masalAra"
+                    placeholder="🔍 Bir masal ara..."
+                    aria-label="Masal ara"
+                    oninput="masalAra()">
+            </div>
+
+            <!-- FAVORİ FİLTRESİ -->
+            <div class="favoriFiltre">
+                <button
+                    id="favoriFiltreButonu"
+                    onclick="favorileriGoster()">
+                    ♡ Yalnızca Favorilerim
+                </button>
+            </div>
+
+            <!-- DÖRT MASAL KARTI -->
+            <div class="masallar">
+
+                <!-- 1. MASAL: KELOĞLAN -->
+                <article class="kart" data-masal="keloglan">
+
+                    <img
+                        src="./görseller/keloglan.png"
+                        alt="Keloğlan ve Dev masalı"
+                        class="masalGorseli">
+
+                    <div class="kartYildiz">✧ ✦ ✧</div>
+
+                    <h2>Keloğlan ve Dev</h2>
+
+                    <p>
+                        Keloğlan'ın zekâsı ve cesaretiyle
+                        devlere karşı verdiği mücadeleyi keşfet.
+                    </p>
+
+                    <div class="kartButonlari">
+
+                        <button onclick="masalAc('keloglan')">
+                            Masalı Oku ♡
+                        </button>
+
+                        <button
+                            class="favoriButonu"
+                            onclick="favoriDegistir('keloglan')">
+                            ♡ Favorilere Ekle
+                        </button>
+
+                    </div>
+                </article>
+
+                <!-- 2. MASAL: ZÜMRÜDÜANKA -->
+                <article class="kart" data-masal="zumruduanka">
+
+                    <img
+                        src="./görseller/zumruduanka.png"
+                        alt="Zümrüdüanka Kuşu masalı"
+                        class="masalGorseli">
+
+                    <div class="kartYildiz">✧ ✦ ✧</div>
+
+                    <h2>Zümrüdüanka Kuşu</h2>
+
+                    <p>
+                        Efsanevi Zümrüdüanka'nın büyülü
+                        dünyasına doğru yolculuğa çık.
+                    </p>
+
+                    <div class="kartButonlari">
+
+                        <button onclick="masalAc('zumruduanka')">
+                            Masalı Oku ♡
+                        </button>
+
+                        <button
+                            class="favoriButonu"
+                            onclick="favoriDegistir('zumruduanka')">
+                            ♡ Favorilere Ekle
+                        </button>
+
+                    </div>
+                </article>
+
+                <!-- 3. MASAL: ÜÇ TURUNÇLAR -->
+                <article class="kart" data-masal="uc_turunclar">
+
+                    <img
+                        src="./görseller/uc_turunclar.png"
+                        alt="Üç Turunçlar masalı"
+                        class="masalGorseli">
+
+                    <div class="kartYildiz">✧ ✦ ✧</div>
+
+                    <h2>Üç Turunçlar</h2>
+
+                    <p>
+                        Üç sihirli turunç ve bir şehzadenin
+                        büyülü yolculuğunu keşfet.
+                    </p>
+
+                    <div class="kartButonlari">
+
+                        <button onclick="masalAc('uc_turunclar')">
+                            Masalı Oku ♡
+                        </button>
+
+                        <button
+                            class="favoriButonu"
+                            onclick="favoriDegistir('uc_turunclar')">
+                            ♡ Favorilere Ekle
+                        </button>
+
+                    </div>
+                </article>
+
+                <!-- 4. MASAL: ALTIN SAÇLI KIZ -->
+                <article class="kart" data-masal="altin_sacli_kiz">
+
+                    <img
+                        src="./görseller/altin_sacli_kiz.png"
+                        alt="Altın Saçlı Kız masalı"
+                        class="masalGorseli">
+
+                    <div class="kartYildiz">✧ ✦ ✧</div>
+
+                    <h2>Altın Saçlı Kız</h2>
+
+                    <p>
+                        Altın saçlarıyla tanınan genç bir kızın
+                        cesaret, dostluk ve özgürlük dolu
+                        büyülü hikâyesini keşfet.
+                    </p>
+
+                    <div class="kartButonlari">
+
+                        <button onclick="masalAc('altin_sacli_kiz')">
+                            Masalı Oku ♡
+                        </button>
+
+                        <button
+                            class="favoriButonu"
+                            onclick="favoriDegistir('altin_sacli_kiz')">
+                            ♡ Favorilere Ekle
+                        </button>
+
+                    </div>
+                </article>
+
+<!-- 5. MASAL: BILLUR KÖŞK -->
+<article class="kart" data-masal="billur_kosk">
+
+    <img
+        src="./görseller/billur_kosk.png"
+        alt="Billur Köşk masalının çizimi"
+        class="masalGorseli">
+
+    <div class="kartYildiz">✧ ✦ ✧</div>
+
+    <h2>Billur Köşk</h2>
+
+    <p>
+        Işıltılı bir köşkün gizemini keşfeden
+        genç bir kızın cesaret ve iyilik dolu
+        büyülü yolculuğuna katıl.
+    </p>
+
+    <div class="kartButonlari">
+
+        <button onclick="masalAc('billur_kosk')">
+            Masalı Oku ♡
+        </button>
+
+        <button
+            class="favoriButonu"
+            onclick="favoriDegistir('billur_kosk')">
+            ♡ Favorilere Ekle
+        </button>
+
+    </div>
+
+</article>
+
+<!-- 6. MASAL: UÇAN HALININ SIRRI -->
+<article class="kart" data-masal="ucan_hali">
+
+    <img
+        src="./görseller/ucan_hali.png"
+        alt="Uçan Halının Sırrı masalının çizimi"
+        class="masalGorseli">
+
+    <div class="kartYildiz">✧ ✦ ✧</div>
+
+    <h2>Uçan Halının Sırrı</h2>
+
+    <p>
+        Sihirli bir halının peşine düşen
+        genç bir kahramanın gökyüzüne uzanan
+        büyülü macerasını keşfet.
+    </p>
+
+    <div class="kartButonlari">
+
+        <button onclick="masalAc('ucan_hali')">
+            Masalı Oku ♡
+        </button>
+
+        <button
+            class="favoriButonu"
+            onclick="favoriDegistir('ucan_hali')">
+            ♡ Favorilere Ekle
+        </button>
+
+    </div>
+
+</article>
+
+<!-- 7. MASAL: SİHİRLİ NAR AĞACI -->
+<article class="kart" data-masal="sihirli_nar_agaci">
+
+    <img
+        src="./görseller/sihirli_nar_agaci.png"
+        alt="Sihirli Nar Ağacı masalının çizimi"
+        class="masalGorseli">
+
+    <div class="kartYildiz">✧ ✦ ✧</div>
+
+    <h2>Sihirli Nar Ağacı</h2>
+
+    <p>
+        Gizemli bir nar ağacının sırrını keşfeden
+        genç bir kızın iyilik ve cesaret dolu
+        büyülü yolculuğuna katıl.
+    </p>
+
+    <div class="kartButonlari">
+
+        <button onclick="masalAc('sihirli_nar_agaci')">
+            Masalı Oku ♡
+        </button>
+
+        <button
+            class="favoriButonu"
+            onclick="favoriDegistir('sihirli_nar_agaci')">
+            ♡ Favorilere Ekle
+        </button>
+
+    </div>
+
+</article>
+
+<!-- 8. MASAL: BÜYÜLÜ GEYİĞİN SIRRI -->
+<article class="kart" data-masal="buyulu_geyik">
+
+    <img
+        src="./görseller/buyulu_geyik.png"
+        alt="Büyülü Geyiğin Sırrı masalının çizimi"
+        class="masalGorseli">
+
+    <div class="kartYildiz">✧ ✦ ✧</div>
+
+    <h2>Büyülü Geyiğin Sırrı</h2>
+
+    <p>
+        Ormanın derinliklerinde karşılaştığı
+        büyülü bir geyikle dost olan genç bir kızın
+        gizemli macerasını keşfet.
+    </p>
+
+    <div class="kartButonlari">
+
+        <button onclick="masalAc('buyulu_geyik')">
+            Masalı Oku ♡
+        </button>
+
+        <button
+            class="favoriButonu"
+            onclick="favoriDegistir('buyulu_geyik')">
+            ♡ Favorilere Ekle
+        </button>
+
+    </div>
+
+</article>
+
+
+<!-- 9. MASAL: DENİZİN SİHİRLİ YUNUSU -->
+<article class="kart" data-masal="sihirli_yunus">
+
+    <img
+        src="./görseller/denizin_sihirli_yunusu.png"
+        alt="Denizin Sihirli Yunusu masalının çizimi"
+        class="masalGorseli">
+
+    <div class="kartYildiz">✧ ✦ ✧</div>
+
+    <h2>Denizin Sihirli Yunusu</h2>
+
+    <p>
+        Deniz kenarında yaşayan bir kızın,
+        büyülü bir yunusla kurduğu dostluğu
+        ve denizin gizemli dünyasını keşfet.
+    </p>
+
+    <div class="kartButonlari">
+
+        <button onclick="masalAc('sihirli_yunus')">
+            Masalı Oku ♡
+        </button>
+
+        <button
+            class="favoriButonu"
+            onclick="favoriDegistir('sihirli_yunus')">
+            ♡ Favorilere Ekle
+        </button>
+
+    </div>
+
+</article>
+
+<!-- 10. MASAL: AY IŞIĞININ ANAHTARI -->
+<article class="kart" data-masal="ay_isiginin_anahtari">
+
+    <img
+        src="./görseller/ay_isiginin_anahtari.png"
+        alt="Ay Işığının Anahtarı masalının çizimi"
+        class="masalGorseli">
+
+    <div class="kartYildiz">✧ ✦ ✧</div>
+
+    <h2>Ay Işığının Anahtarı</h2>
+
+    <p>
+        Ay ışığında parlayan gizemli bir anahtarın
+        sırrını çözmeye çalışan genç bir kızın
+        yıldızlarla dolu büyülü macerasını keşfet.
+    </p>
+
+    <div class="kartButonlari">
+
+        <button onclick="masalAc('ay_isiginin_anahtari')">
+            Masalı Oku ♡
+        </button>
+
+        <button
+            class="favoriButonu"
+            onclick="favoriDegistir('ay_isiginin_anahtari')">
+            ♡ Favorilere Ekle
+        </button>
+
+    </div>
+
+</article>
+
+            </div>
+
+            <p id="sonucMesaji" aria-live="polite">
+                Bu aramaya uygun masal bulunamadı.
+            </p>
+
+        </section>
+
+        <!-- MASAL OKUMA BÖLÜMÜ -->
+        <section id="okumaAlani" aria-live="polite">
+
+            <div class="kartYildiz">✧ ✦ ✧</div>
+
+            <h2 id="masalBasligi"></h2>
+
+            <p id="masalMetni"></p>
+
+            <button onclick="masalKapat()">
+                Masalı Kapat
+            </button>
+
+        </section>
+<!-- MASAL ANALİZLERİ -->
+<section class="analizBolumu" id="analizler">
+
+    <h2>✨ Masalların Gizli Dünyası ✨</h2>
+
+    <p class="analizAciklama">
+        Masalların büyülü dünyasını kelimelerle keşfet!
+        Google Colab ve Python kullanılarak 10 farklı
+        masal üzerinde metin analizi gerçekleştirilmiştir.
+    </p>
+
+    <div class="analizIstatistik">
+        <div>
+            <strong>10</strong>
+            <p>Masal Sayısı</p>
+        </div>
+
+        <div>
+            <strong>6.817</strong>
+            <p>Temiz Kelime Sayısı</p>
+        </div>
+
+        <div>
+            <strong>50</strong>
+            <p>Anahtar Kelime Seçimi</p>
+        </div>
+    </div>
+
+    <div class="analizKartlari">
+
+        <div class="analizKart">
+            <h3>En Sık Kullanılan Kelimeler</h3>
+            <img src="analiz/kelime_sikligi.png"
+                 alt="Kelime sıklığı grafiği">
+            <p>Masallarda en sık kullanılan 15 kelimeyi keşfet.</p>
+        </div>
+
+        <div class="analizKart">
+            <h3>Masalların Karşılaştırılması</h3>
+            <img src="analiz/masal_karsilastirma.png"
+                 alt="Masal karşılaştırma grafiği">
+            <p>Masalların temizlenmiş kelime sayılarını karşılaştır.</p>
+        </div>
+
+        <div class="analizKart">
+            <h3>Masalların Kelime Bulutu</h3>
+            <img src="analiz/kelime_bulutu.png"
+                 alt="Masalların kelime bulutu">
+            <p>Masalların öne çıkan kelimelerini görsel olarak keşfet.</p>
+        </div>
+
+    </div>
+<!-- ETKİLEŞİMLİ MASAL ANALİZİ -->
+
+<div class="etkilesimliAnaliz">
+
+    <h3>✨ Masalını Seç, Kelimelerini Keşfet ✨</h3>
+
+    <p>Bir masal seçerek kelime sayısını ve anahtar kelimelerini keşfet.</p>
+
+    <select id="analizMasalSec">
+        <option value="">Bir masal seçiniz</option>
+    </select>
+
+    <div id="analizSonuc" class="analizSonuc" hidden>
+
+        <h3 id="analizMasalAdi"></h3>
+
+        <div id="analizKelimeSayisi"></div>
+
+        <p>Temizlenmiş Kelime Sayısı</p>
+
+        <hr>
+
+        <h4>Anahtar Kelimeler</h4>
+
+        <div id="analizAnahtarKelimeler"></div>
+
+    </div>
+
+</div>
+</section>
+<!-- API ENTEGRASYONU -->
+
+<section class="apiBolumu" id="kesfet">
+
+    <h2>✨ Masalların Ötesini Keşfet ✨</h2>
+
+    <p>
+        Masallarda karşılaştığın kelimelerin
+        ve kavramların anlamlarını keşfet!
+    </p>
+
+    <div class="apiArama">
+
+        <input
+            type="text"
+            id="apiKelime"
+            placeholder="Örneğin: Zümrüdüanka"
+            aria-label="Araştırılacak kelime"
+        >
+
+        <button type="button" id="apiAraButon">
+            Keşfet
+        </button>
+
+    </div>
+
+    <div id="apiSonuc" aria-live="polite"></div>
+
+    <p class="apiKaynak">
+        Bilgi kaynağı: Vikipedi
+    </p>
+
+</section>
+        <!-- HAKKIMIZDA -->
+        <section class="hakkimizda" id="hakkimizda">
+
+            <h2>✧ Bir Masalın Başlangıcı ✧</h2>
+
+            <p>
+                Masal Dünyası, geleneksel masalların büyülü
+                atmosferini dijital ortamda yaşatmak için
+                tasarlanmış bir masal koleksiyonudur.
+                Her hikâye, hayal gücüne açılan yeni bir kapıdır.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        ✦ Masal Dünyası ✦
+        <p>Bir varmış, bir yokmuş...</p>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
